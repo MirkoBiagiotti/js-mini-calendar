@@ -1,0 +1,73 @@
+/* Minimal styling for the calendar component */
+.mb-calendar {
+  max-width: 360px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(10,10,10,0.03);
+}
+
+.mb-cal-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:8px;
+}
+
+.mb-cal-title {
+  font-weight:600;
+  font-size:1rem;
+}
+
+.mb-cal-nav button {
+  background:transparent;
+  border: none;
+  padding:6px;
+  cursor:pointer;
+  font-size:1.1rem;
+}
+
+.mb-cal-weekdays {
+  display:grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align:center;
+  font-size:0.8rem;
+  color:#666;
+  margin-bottom:6px;
+}
+
+.mb-cal-grid {
+  display:grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap:4px;
+}
+
+.mb-day {
+  min-height:44px;
+  display:flex;
+  align-items:flex-start;
+  padding:6px;
+  border-radius:6px;
+  cursor:pointer;
+  transition: background .12s ease;
+  user-select:none;
+}
+
+.mb-day:hover { background:#f5f5f5; }
+
+.mb-day.outside { color:#bdbdbd; }
+.mb-day.today {
+  border:1px solid #2b90ff;
+  background:linear-gradient(180deg, rgba(43,144,255,0.06), transparent);
+}
+
+.mb-day .date-num { font-weight:600; margin-right:6px; }
+.mb-day .meta { font-size:0.8rem; color:#666; margin-top:2px; }
+
+/* responsive */
+@media (max-width:420px) {
+  .mb-calendar { max-width:100%; padding:8px; }
+  .mb-day { min-height:40px; padding:4px; }
+}

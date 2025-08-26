@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MiniCalendar — Demo</title>
+  <link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+  <div id="mini-calendar" class="mc-calendar"></div>
+
+  <script type="module">
+    import MiniCalendar from './calendar.js';
+
+    const cal = new MiniCalendar('#mini-calendar', {
+      year: new Date().getFullYear(),
+      month: new Date().getMonth() + 1, // 1..12
+      weekStartsOn: 1, // 0 = Sunday, 1 = Monday
+      language: 'en',
+      showDays: true,
+      onDateClick: (date, el) => {
+        console.log('clicked date:', date.toISOString());
+      }
+    });
+
+    // For debugging
+    window.__MINI_CAL = cal;
+  </script>
+</body>
+</html>
