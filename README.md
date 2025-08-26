@@ -185,6 +185,7 @@ This repository is designed as an educational starting point. Contributions are 
 ## Changelog (short)
 
 - **v0.1.0** — initial demo release.
+- **v0.1.1** — refactor: use event delegation; improved `destroy()` (removes listeners and clears references); basic keyboard support and ARIA labels.
 
 ---
 
